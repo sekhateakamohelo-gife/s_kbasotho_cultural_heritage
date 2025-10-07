@@ -1,0 +1,344 @@
+ body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background-color:#f7f3ef;
+  color: #3e2723;
+
+
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: #333333;
+}
+
+ul li {
+  float: left;
+}
+
+ul li a {
+  display: flex;
+  color: white;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+ul li a:hover {
+  background-color: #b5a56b;
+}
+
+.home-section {
+text-align: center;
+padding: 50px;
+
+}
+.grid-container{
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 15px;
+       background-color: #3e2723;
+    }
+
+    .clothing-item {
+      margin-top: 50px;
+      background-color: #fff;
+      border: 1px solid #d4c5b4;
+      border-radius: 50px;
+      padding: 20px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      transition: transform 0.2s;
+    }
+
+    .clothing-item:hover {
+      transform: scale(1.02);
+      background-color: #808e26;
+    }
+
+    .clothing-item img {
+      width: 100%;
+      border-radius: 8px;
+      max-height: 200px;
+      object-fit: cover;
+      margin-bottom: 15px;
+    }
+
+    .clothing-item h3 {
+      margin-top: 0;
+      font-size: 1.2rem;
+    }
+
+    .clothing-item p {
+      font-size: 0.95rem;
+      line-height: 1.5;
+    }
+
+    .clothing-item a {
+      display: inline-block;
+      margin-top: 10px;
+      text-decoration: none;
+      color: #8b4e0f;
+      font-weight: bold;
+    }
+
+    .clothing-item a:hover {
+      text-decoration: underline;
+    }
+
+  
+  
+      .clothing-item {
+        padding: 15px;
+      }
+      .p {
+         font-family: 'Georgia', serif;
+         font-style: italic;
+         font-weight: bold;
+         text-align: center;
+         color: #3e2723;
+
+      }
+
+
+
+.Basotho-ch {
+  font-size: 1.8em;
+  font-style: italic;
+  font-weight: bold;
+  color: #f9f9f9;
+  margin: 0;
+}
+
+.navbar {
+  background-color: #3e2723;
+  padding: 10px 30px;
+  color: white;
+}
+
+
+.navbar-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar-left h1 {
+  font-size: 1.8em;
+  font-style: italic;
+  font-weight: bold;
+  margin: 0;
+}
+
+
+.navbar-right {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar-right a {
+  text-decoration: none;
+  color: white;
+  transition: color 0.3s;
+}
+
+.navbar-right a:hover {
+  color: #3e2723;
+}
+
+
+       body {
+      font-family: Arial, sans-serif;
+      background: #fafafa;
+      line-height: 1.6;
+      margin: 20px;
+    }
+    section {
+      margin-bottom: 25px;
+      padding: 15px;
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+       background-color: #f7f3ef;
+     
+    }
+    h2 {
+      color: #333;
+    }
+    strong {
+      color: #444;
+    }
+    video, audio {
+      display: block;
+      width: 100%;
+      max-width: 600px;
+      margin: 15px auto;
+      border-radius: 10px;
+    }
+
+
+ body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f4f1ed;
+      color: #2d2d2d;
+    }
+
+    header{
+      background-color: #5e3c2d;
+      color: white;
+      text-align: center;
+      padding: 20px 10px;
+    }
+
+    h1, h2 {
+      color: #5e3c2d;
+    }
+
+    main {
+      padding: 30px 20px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .crafts-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+      border-radius: 30px;
+       background-color: #3e2723;
+    }
+
+    .craft-card {
+      background-color: #fff;
+      border: 1px solid #d4c5b4;
+      border-radius: 50px;
+      padding: 20px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      transition: transform 0.2s;
+
+    }
+
+    .craft-card:hover {
+      transform: scale(1.02);
+      
+     background-color: #808e26;
+    }
+
+    .craft-card img {
+      width: 100%;
+      border-radius: 50px;
+      max-height: 200px;
+      object-fit: cover;
+      margin-bottom: 15px;
+    }
+
+    .craft-card h3 {
+      margin-top: 0;
+      font-size: 1.2rem;
+    }
+
+    .craft-card p {
+      font-size: 0.95rem;
+      line-height: 1.5;
+    }
+
+    .craft-card a {
+      display: inline-block;
+      margin-top: 10px;
+      text-decoration: none;
+      color: #8b4e0f;
+      font-weight: bold;
+    }
+
+    .craft-card a:hover {
+      text-decoration: underline;
+    }
+
+  
+  
+      .craft-card {
+        padding: 15px;
+      }
+   
+    form {
+      max-width: 500px;
+      margin: auto;
+      background: white;
+      padding: 15px;
+      border-radius: 8px;
+      box-shadow: 20px;
+    }
+    .form-title {
+      text-align: center;
+      color: #333;
+      font-size: 20px;
+      font-weight: bold;
+      margin-bottom: 15px;
+    }
+    label {
+      display: block;
+      margin-top: 10px;
+      font-weight: bold;
+    }
+    input, textarea {
+      width: 100%;
+      padding: 8px;
+      margin-top: 5px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+    input:focus, textarea:focus {
+      border-color: blue;
+      outline: none;
+    }
+    button {
+      margin-top: 15px;
+      width: 100%;
+      padding: 10px;
+      background: blue;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: darkblue;
+    }
+    .performances {
+  padding: 2rem;
+  background: #fafafa;
+}
+
+.performances h2 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  font-size: 2rem;
+  color: #333;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1rem;
+}
+
+.grid article {
+  background: white;
+  padding: 1rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  transition: transform 0.2s ease;
+}
+
+.grid strong {
+  color:#b23b3b;
+}
+
+
+    
